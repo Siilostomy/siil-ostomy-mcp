@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "siil-ostomy-store": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.siilostomy.com/mcp"
+      ]
+    },
+    "siil-ostomy-guides": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.siilostomy.com/content-mcp/mcp"
+      ]
+    }
+  }
+}
