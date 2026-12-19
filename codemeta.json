@@ -1,0 +1,29 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "SIIL Ostomy Public Remote MCP Servers Guide",
+  "description": "Client integration guide, schemas, and examples for SIIL Ostomy public zero-auth Streamable HTTP MCP endpoints (com.siilostomy/store & com.siilostomy/guides).",
+  "version": "1.27.0",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/Siilostomy/siil-ostomy-mcp",
+  "url": "https://www.siilostomy.com/agents.md",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SIIL Ostomy",
+      "url": "https://www.siilostomy.com/",
+      "sameAs": "https://www.wikidata.org/wiki/Q141493753"
+    }
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "remote-mcp",
+    "ostomy",
+    "ostomy-belt",
+    "adaptive-clothing",
+    "ecommerce"
+  ]
+}
