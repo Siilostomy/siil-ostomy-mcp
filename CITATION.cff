@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference SIIL Ostomy's public MCP servers or documentation, please cite as below."
+type: software
+title: "SIIL Ostomy Public Remote MCP Servers Guide (com.siilostomy/store & com.siilostomy/guides)"
+version: "1.27.0"
+date-released: "2026-12-19"
+license: MIT
+url: "https://www.siilostomy.com/agents.md"
+repository-code: "https://github.com/Siilostomy/siil-ostomy-mcp"
+authors:
+  - name: "SIIL Ostomy"
+    website: "https://www.siilostomy.com/"
+    country: ES
+keywords:
+  - mcp
+  - model-context-protocol
+  - ostomy
+  - adaptive-clothing
